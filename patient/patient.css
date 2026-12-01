@@ -37,26 +37,6 @@ body {
     opacity: 0.9;
 }
 
-.back-btn {
-    position: absolute;
-    left: 30px;
-    top: 30px;
-    padding: 11px 20px;
-    background: white;
-    color: #1769aa;
-    border: none;
-    border-radius: 8px;
-    font-size: 15px;
-    font-weight: 600;
-    cursor: pointer;
-    transition: 0.3s;
-}
-
-.back-btn:hover {
-    background: #e8f5fb;
-    transform: translateX(-2px);
-}
-
  
 .registration-container {
     width: 90%;
@@ -377,11 +357,6 @@ textarea {
 
     .header-content h1 {
         font-size: 26px;
-    }
-
-    .back-btn {
-        position: static;
-        margin-bottom: 18px;
     }
 
     .registration-container {
